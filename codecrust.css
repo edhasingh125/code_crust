@@ -1,0 +1,47 @@
+.divofnav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    align-items: center;
+    background-color: orange;
+    text-align: center;
+    
+}
+.logo1{
+    padding:15px;
+    text-align: center;
+    align-items: center;
+}
+.navbar{
+    background-color: orange;
+    align-content: center;
+    
+    
+}
+
+.navlink{
+    text-decoration: none;
+    color: white;
+    align-content: center;
+    text-align: center;
+    justify-content: center;
+}
+
+main {
+    text-align: center;
+}
+
+img {
+    width: 500px;
+    height: 350px;
+}
+.Review{
+    justify-content: left;
+    background-color: bisque;
+}
+footer{
+    background-color: rgb(233, 231, 121);
+    padding: 15px;
+    text-align: center;
+
+}
